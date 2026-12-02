@@ -72,18 +72,18 @@ Posts: 128; public indexable: 117.
 | abu-dhabi-evening-beach-2012.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-24 |
 | abu-dhabi-family-meal-planning-guide.md | Review unique answer, overlap and current sources | no | 2026-09-26 |
 | abu-dhabi-family-summer-indoor-itinerary.md | Review unique answer, overlap and current sources | no | 2026-11-15 |
-| abu-dhabi-first-30-days.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
+| abu-dhabi-first-30-days.md | Review unique answer, overlap and current sources | no | 2026-11-16 |
 | abu-dhabi-flame-tree-street.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-24 |
 | abu-dhabi-hotel-evening-2019.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-24 |
 | abu-dhabi-hotel-work-stay-2014.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-25 |
 | abu-dhabi-immersive-exhibit-2021.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-24 |
-| abu-dhabi-korean-community-space-2015.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-25 |
+| abu-dhabi-korean-community-space-2015.md | Verify first-hand scope, captions and factual claims | yes | 2026-11-16 |
 | abu-dhabi-liwa-bus-guide.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
 | abu-dhabi-liwa-rental-car-guide.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
 | abu-dhabi-mall-dining-guide.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
 | abu-dhabi-mawaqif-parking-guide.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
 | abu-dhabi-national-aquarium.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-25 |
-| abu-dhabi-neighborhood-playground-2019.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-25 |
+| abu-dhabi-neighborhood-playground-2019.md | Verify first-hand scope, captions and factual claims | yes | 2026-11-16 |
 | abu-dhabi-offline-map-navigation-guide.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
 | abu-dhabi-public-transport-guide.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
 | abu-dhabi-shopping-budget-guide.md | Review unique answer, overlap and current sources | no | 2026-08-25 |
@@ -95,7 +95,7 @@ Posts: 128; public indexable: 117.
 | abu-dhabi-translation-emergency-app-guide.md | Review unique answer, overlap and current sources | no | 2026-09-25 |
 | abu-dhabi-transport-apps-guide.md | Review unique answer, overlap and current sources | no | 2026-08-25 |
 | abu-dhabi-travel-data-usage-guide.md | Review unique answer, overlap and current sources | no | 2026-08-25 |
-| abu-dhabi-water-delivery-2014.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-24 |
+| abu-dhabi-water-delivery-2014.md | Verify first-hand scope, captions and factual claims | yes | 2026-11-16 |
 | abu-dhabi-where-to-stay-area-guide.md | Review unique answer, overlap and current sources | no | 2026-11-15 |
 | aed-exchange-guide.md | Review unique answer, overlap and current sources | no | 2026-11-16 |
 | ajman-karak-tea-1.md | Verify first-hand scope, captions and factual claims | no | 2026-08-24 |
@@ -159,7 +159,7 @@ Posts: 128; public indexable: 117.
 | uae-tourist-vat-refund-guide.md | Review unique answer, overlap and current sources | no | 2026-11-15 |
 | uae-zoo-afternoon-2014.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-25 |
 | uaq-uae.md | Draft: keep unpublished pending review | yes | 2026-07-15 |
-| yas-island-morning-2014.md | Verify first-hand scope, captions and factual claims | yes | 2026-08-24 |
+| yas-island-morning-2014.md | Verify first-hand scope, captions and factual claims | yes | 2026-11-16 |
 | yas-island-planning-guide.md | Review unique answer, overlap and current sources | no | 2026-11-15 |
 | yas-island-theme-park-choice-guide.md | Review unique answer, overlap and current sources | no | 2026-08-25 |
 | yas-island-where-to-stay-guide.md | Review unique answer, overlap and current sources | no | 2026-11-15 |
