@@ -2,6 +2,7 @@
 title: "Sir Bani Yas Wildlife Safari 가이드: Arabian Wildlife Park 예약·동선"
 description: "Sir Bani Yas Island의 Arabian Wildlife Park와 4x4 wildlife drive, day pass, 가족 방문과 예약 시 확인할 내용을 현재 공식 안내 기준으로 정리했습니다."
 pubDate: "2026-08-25T22:35:00+09:00"
+updatedDate: "2026-12-02T23:10:00+09:00"
 author: "아부라이프"
 category: "UAE 문화"
 tags: ["Arabian Wildlife Park", "Sir Bani Yas safari", "Arabian Oryx", "시르바니야스 사파리", "UAE 야생동물"]
@@ -23,7 +24,19 @@ Sir Bani Yas Island를 찾는 가장 큰 이유 중 하나가 **Arabian Wildlife
 
 Anantara 숙박객은 리조트 activity team을 통해 nature and wildlife drive를 예약할 수 있습니다. Experience Abu Dhabi는 숙박하지 않더라도 **availability에 따라 Arabian Wildlife Park day pass를 문의할 수 있다**고 안내합니다.
 
-공식 관광 안내는 day visit은 사전예약이 필요하고, 보트 이동이 포함될 수 있다고 설명합니다. 따라서 현장 도착 후 즉흥적으로 사파리만 구매할 수 있다고 생각하지 않는 것이 좋습니다.
+2026년 12월 2일 확인한 Experience Abu Dhabi 안내는 당일 방문을 **한 달 전에 예약**하도록 명시하며, day pass에 Jebel Dhanna 왕복 보트와 섬 제티에서 리조트까지의 픽업이 포함된다고 설명합니다. 가격은 계절에 따라 달라지고 비숙박객 이용은 가능 여부에 따릅니다. 이는 관광청 안내이며, 실제 예약 확정서의 포함 항목과 운항 조건은 운영팀에 다시 확인해야 합니다.
+
+### 예약 문의 때 구분할 다섯 항목
+
+| 항목 | 운영팀에 확인할 질문 |
+| --- | --- |
+| 방문 형태 | 숙박객 활동 예약인가, 비숙박객 day pass인가? |
+| 확정 범위 | 결제한 금액에 사파리·보트·섬 내 이동이 각각 포함되는가? |
+| 동반자 조건 | 일행의 실제 나이와 이동 지원 필요 사항으로 참여 가능한가? |
+| 시간 연결 | 집결·보트·활동 시작·귀환 시각이 하나의 일정으로 확정됐는가? |
+| 변경 상황 | 보트 결항이나 활동 취소 시 변경·환불은 어떻게 처리되는가? |
+
+위 표는 문의 목록이지 운영사가 제공한다고 확인된 서비스 목록은 아닙니다. 답변 대기와 예약 확정을 구분하고, 특정 동물 관찰을 포함 조건으로 해석하지 마세요.
 
 전체 이동은 [Sir Bani Yas 이동·왕복 보트 통합 가이드](/2026/08/sir-bani-yas-island-getting-there-guide)에서 확인할 수 있습니다.
 
@@ -45,7 +58,7 @@ Arabian Wildlife Park 자체는 가족 여행에 잘 맞는 편이지만, 아부
 - 식사·휴식
 - 귀가 보트 또는 숙박
 
-그래서 당일치기보다 1박이 더 편한 가족도 많습니다. [Sir Bani Yas 1박 일정](/2026/08/sir-bani-yas-island-overnight-itinerary)에서 하루 흐름을 따로 정리했습니다.
+숙박 여부는 가족별 이동 부담과 예약 가능 시간에 따라 판단해야 합니다. [Sir Bani Yas 1박 일정](/2026/08/sir-bani-yas-island-overnight-itinerary)에서는 보트·체크인·활동을 연결하는 방법을 다룹니다. 이 글은 사파리 참여와 예약 조건에 집중합니다.
 
 ## 보전지역이라는 맥락도 함께 봅니다
 
