@@ -2,7 +2,7 @@
 title: "아부다비↔알아인 버스 가이드: 요금·운행·도착 후 이동"
 description: "아부다비와 알아인 사이 시외버스의 현재 요금, 매시간 운행 안내와 알아인 도착 후 시내버스 비용을 구분해 정리했습니다."
 pubDate: "2026-08-25T21:50:00+09:00"
-updatedDate: "2026-09-25T16:50:00+09:00"
+updatedDate: "2026-12-02T22:55:00+09:00"
 author: "아부라이프"
 category: "아부다비 한인 생활"
 tags: ["Al Ain", "알아인 버스", "아부다비 알아인", "Abu Dhabi Mobility", "시외버스"]
@@ -62,20 +62,9 @@ Abu Dhabi Mobility는 현재 알아인 방향 Inter City Services를 다음과 �
 
 Jebel Hafeet까지 넣을 수 있는지는 관광지 수가 아니라 이 네 가지가 맞아떨어지는지로 판단하세요. 현지 이동이 두 번 이상 필요하면 렌터카와 총비용을 비교하는 편이 더 정확합니다.
 
-## 출발 전 5분 체크
-
-버스 여행은 요금보다 **도착 후 첫 이동과 귀가편**을 먼저 고정하면 실수가 줄어듭니다.
-
-| 확인 순서 | 실제로 정할 것 | 정하지 못했을 때의 대안 |
-| --- | --- | --- |
-| 1 | 아부다비 출발역과 출발편 | 공식 시간표 또는 고객센터로 당일편 재확인 |
-| 2 | 알아인에서 내릴 역과 첫 목적지 | 현지 택시 비용을 별도 예산으로 잡기 |
-| 3 | 마지막 방문지에서 터미널까지 시간 | 일몰 전 도심으로 돌아오는 일정으로 축소 |
-| 4 | 돌아오는 버스의 현실적인 마지막 편 | 오아시스·도심 중심으로 장소 수 줄이기 |
-
-Jebel Hafeet까지 넣을 수 있는지는 관광지 수가 아니라 이 네 가지가 맞아떨어지는지로 판단하세요. 현지 이동이 두 번 이상 필요하면 렌터카와 총비용을 비교하는 편이 더 정확합니다.
-
 ## 확인한 공식 자료
+
+2026년 12월 2일 Inter City Services의 Regular AED 30, Premium AED 40 및 구매 장소를 재확인했습니다. 페이지의 ‘매시간’은 서비스 개요이며 특정 날짜·정류장의 출발을 보장하는 시간표가 아닙니다. 시내버스 요금과 패스 조건은 위에 적힌 9월 확인 자료로, 이번 수정에서 재검증한 항목과 구분합니다.
 
 - [Abu Dhabi Mobility - Inter City Services](https://admobility.gov.ae/en/inter-city-services)
 - [Abu Dhabi Mobility - Public Transport Fare](https://admobility.gov.ae/en/pb-bus-service/hafilat-public-buses-fees)
