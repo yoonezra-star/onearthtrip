@@ -15,7 +15,14 @@ const heroImageAlt = heroPost?.data.heroImage
   : "";
 const latestPosts = posts.slice(0, 6);
 const fieldNotes = posts.filter((post) => post.data.contentType === "field-note");
-const featuredFieldNotes = fieldNotes.filter((post) => post.data.heroImage).slice(0, 3);
+const featuredRecordPaths = [
+  "/2014/09/abu-dhabi-water-delivery-2014.html",
+  "/2014/05/yas-island-morning-2014.html",
+  "/2021/06/sir-bani-yas-coastal-road-2021.html"
+];
+const featuredFieldNotes = featuredRecordPaths
+  .map((permalink) => fieldNotes.find((post) => post.data.permalink === permalink))
+  .filter((post): post is NonNullable<typeof post> => Boolean(post));
 const corePosts = coreStoryPermalinks
   .map((permalink) => posts.find((post) => post.data.permalink === permalink))
   .filter((post): post is NonNullable<typeof post> => Boolean(post));
@@ -232,7 +239,7 @@ const hubListJson = {
           <p>여행 준비와 생활 적응에 필요한 가이드부터, 이 사이트에서만 볼 수 있는 직접 촬영 기록까지 우선순위대로 묶었습니다.</p>
         </div>
         <div class="post-grid">
-          {corePosts.slice(0, 6).map((post) => <PostCard post={post} />)}
+          {corePosts.slice(0, 6).map((post) => <PostCard post={post} showPlaceholder={false} />)}
         </div>
         <div class="hero-actions">
           <a class="primary-link" href="/reading-guide">핵심 글 전체 보기</a>
@@ -296,7 +303,7 @@ const hubListJson = {
         <p>새 글과 옮겨온 글을 같은 형식으로 정리해, 독자가 자연스럽게 다음 글로 이어갈 수 있게 했습니다.</p>
       </div>
       <div class="post-grid">
-        {latestPosts.map((post) => <PostCard post={post} />)}
+        {latestPosts.map((post) => <PostCard post={post} showPlaceholder={false} />)}
       </div>
     </div>
   </section>
