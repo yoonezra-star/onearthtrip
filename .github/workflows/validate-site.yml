@@ -31,6 +31,9 @@ jobs:
       - name: Check internal links
         run: npm run check:links
 
+      - name: Check duplicate article sections
+        run: npm run check:duplicate-sections
+
       - name: Check images
         run: npm run check:images
 

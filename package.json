@@ -7,6 +7,7 @@
     "node": ">=22.0.0"
   },
   "scripts": {
+    "check:duplicate-sections": "node scripts/check-duplicate-sections.mjs",
     "dev": "astro dev --host 127.0.0.1",
     "check:links": "node scripts/check-internal-links.mjs",
     "check:images": "node scripts/check-images.mjs",
